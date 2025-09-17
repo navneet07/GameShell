@@ -1,0 +1,16 @@
+{
+  "tetris": {
+    "name": "Tetris",
+    "description": "Classic Tetris game in terminal",
+    "path": "/Users/ai/Documents/Sept/CLI/Games/tetris-main",
+    "executable": "stack exec tetris",
+    "type": "haskell",
+    "working_dir": "/Users/ai/Documents/Sept/CLI/Games/tetris-main",
+    "requirements": [
+      "stack",
+      "ghc"
+    ],
+    "build_command": "stack build",
+    "category": "puzzle"
+  }
+}

@@ -1,0 +1,10 @@
+flags: {}
+extra-package-dbs: []
+packages:
+  - '.'
+extra-deps: []
+resolver: lts-22.19
+nix:
+  packages:
+    - gcc
+    - ncurses
